@@ -1,0 +1,29 @@
+body, html {
+    margin: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+  }
+  
+  .parallax {
+    background-image: url('https://preview.redd.it/fg8u4w809p171.jpg?width=2400&format=pjpg&auto=webp&s=35f708ce06732c9699387a9ef1b5239c4f0ee253');
+    height: 800px;
+    background-attachment: fixed;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  .parallax.second {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj2pZ2VnQKIt3RNbXIjLmvmiHSWBrJKpzRog&s');
+  }
+  
+  .content {
+    height: 300px;
+    background-color: #ff0000;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+  }
+  
