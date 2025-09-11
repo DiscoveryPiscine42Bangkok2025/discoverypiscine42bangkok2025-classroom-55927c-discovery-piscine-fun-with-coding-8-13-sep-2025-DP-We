@@ -1,0 +1,37 @@
+<html>
+<head>
+  <script src="calc.js" defer></script>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #calc {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="calc">
+    <input type="text" id="leftOperand" placeholder="Left operand">
+    <select id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+    </select>
+    <input type="text" id="rightOperand" placeholder="Right operand">
+    <input type="submit" value="Try me!" id="calculateBtn">
+  </div>
+
+</body>
+</html>
